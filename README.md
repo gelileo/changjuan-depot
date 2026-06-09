@@ -29,11 +29,11 @@ discover available books and verify integrity before download.
       "book_id":       "dzl",
       "slug":          "dongzhoulieguozhi",
       "title":         "东周列国志",
-      "author":        "冯梦龙",
-      "edition":       "明",
+      "author":        "冯梦龙 / 蔡元放",
+      "edition":       "明刊本",
       "cover":         null,
       "language":      "zh-CN",
-      "capabilities":  ["cast", "events", "texts"],
+      "capabilities":  ["cast", "timeline", "states"],
       "schema_version": 6,
       "counts":        { "persons": 1234, "events": 5678 },
       "version":       "2026-06-v8",
@@ -66,12 +66,20 @@ discover available books and verify integrity before download.
 Each `.sqlite` bundle is a self-contained export of one book's knowledge graph plus
 full chapter prose. It includes:
 
-- All knowledge-graph tables (`persons`, `events`, `deeds`, `states`, …)
+- The canonical knowledge-graph tables (`persons`, `events`, `event_participants`,
+  `states`, `places`, `person_relations`, …) plus the export-enrichment tables
+  (`citations`, `deed_importance`, `events`/`persons` prominence columns,
+  `events.narrative_seq`).
 - `chapter_texts(chapter INTEGER PRIMARY KEY, markdown TEXT)` — full chapter prose
   folded in by `pipeline.export_enrich.build_chapter_texts` at export time so the
   downloaded file is standalone. The bundled reader uses a separate `texts/` payload;
   this table is for the downloaded-book path only.
-- `manifest` table with `schema_version`, `version`, `generated_at`.
+
+**There is no `manifest` table in the bundle.** Book metadata
+(`schema_version`, `version`, `counts`, `capabilities`, title/author/…) lives in the
+catalog entry, not inside the `.sqlite` — the catalog entry *is* the manifest, so a
+reader can register a book from `catalog.json` alone and treat the `.sqlite` purely as
+queryable data.
 
 ---
 
