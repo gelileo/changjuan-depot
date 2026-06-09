@@ -1,0 +1,54 @@
+{
+  "catalog_schema": 1,
+  "generated_at": "2026-06-09T00:18:39.171949+00:00",
+  "source": {
+    "name": "changjuan depot",
+    "baseUrl": "https://raw.githubusercontent.com/gelileo/changjuan-depot/main/"
+  },
+  "books": [
+    {
+      "book_id": "dzl",
+      "slug": "dongzhoulieguozhi",
+      "title": "东周列国志",
+      "author": "冯梦龙 / 蔡元放",
+      "edition": "明刊本",
+      "cover": null,
+      "capabilities": [
+        "cast",
+        "timeline",
+        "states"
+      ],
+      "schema_version": 6,
+      "counts": {
+        "audit_log": 16710,
+        "chapter_texts": 108,
+        "citations": 590,
+        "conflicts": 1044,
+        "deed_importance": 5669,
+        "entity_citations": 18106,
+        "event_participants": 5766,
+        "event_places": 102,
+        "event_relations": 1052,
+        "events": 2141,
+        "merge_candidates": 160,
+        "person_relations": 849,
+        "person_states": 1234,
+        "person_variants": 2488,
+        "persons": 1703,
+        "pipeline_runs": 126,
+        "places": 683,
+        "qa_samples": 120,
+        "rejected_merges": 1,
+        "state_capitals": 0,
+        "states": 80
+      },
+      "version": "2026-06-v8",
+      "language": "zh-CN",
+      "bundle": {
+        "path": "books/dzl/dzl-2026-06-v8.sqlite",
+        "bytes": 17969152,
+        "sha256": "28438969ffd3c18250664c62fbeb8dd6169a8d3fe49e4c9e607731cd74ffa5f2"
+      }
+    }
+  ]
+}
