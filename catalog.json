@@ -1,6 +1,6 @@
 {
   "catalog_schema": 1,
-  "generated_at": "2026-06-09T00:18:39.171949+00:00",
+  "generated_at": "2026-06-11T20:40:31.723294+00:00",
   "source": {
     "name": "changjuan depot",
     "baseUrl": "https://raw.githubusercontent.com/gelileo/changjuan-depot/main/"
@@ -16,11 +16,11 @@
       "capabilities": [
         "cast",
         "timeline",
-        "states"
+        "groups"
       ],
-      "schema_version": 6,
+      "schema_version": 7,
       "counts": {
-        "audit_log": 16710,
+        "audit_log": 16707,
         "chapter_texts": 108,
         "citations": 590,
         "conflicts": 1044,
@@ -30,24 +30,24 @@
         "event_places": 102,
         "event_relations": 1052,
         "events": 2141,
+        "group_seats": 0,
+        "groups": 80,
         "merge_candidates": 160,
+        "person_groups": 1234,
         "person_relations": 849,
-        "person_states": 1234,
         "person_variants": 2488,
         "persons": 1703,
         "pipeline_runs": 126,
         "places": 683,
         "qa_samples": 120,
-        "rejected_merges": 1,
-        "state_capitals": 0,
-        "states": 80
+        "rejected_merges": 1
       },
-      "version": "2026-06-v8",
+      "version": "2026-06-v9",
       "language": "zh-CN",
       "bundle": {
-        "path": "books/dzl/dzl-2026-06-v8.sqlite",
-        "bytes": 17969152,
-        "sha256": "28438969ffd3c18250664c62fbeb8dd6169a8d3fe49e4c9e607731cd74ffa5f2"
+        "path": "books/dzl/dzl-2026-06-v9.sqlite",
+        "bytes": 17960960,
+        "sha256": "98bae00de0f17d3a44b7ce0cd9d0781b2bfbe870efba6dc47edd814f399e300a"
       }
     }
   ]
