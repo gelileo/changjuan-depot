@@ -1,6 +1,6 @@
 {
   "catalog_schema": 1,
-  "generated_at": "2026-06-11T20:40:31.723294+00:00",
+  "generated_at": "2026-06-15T01:06:18.976942+00:00",
   "source": {
     "name": "changjuan depot",
     "baseUrl": "https://raw.githubusercontent.com/gelileo/changjuan-depot/main/"
@@ -48,6 +48,53 @@
         "path": "books/dzl/dzl-2026-06-v9.sqlite",
         "bytes": 17960960,
         "sha256": "98bae00de0f17d3a44b7ce0cd9d0781b2bfbe870efba6dc47edd814f399e300a"
+      }
+    },
+    {
+      "book_id": "hlm",
+      "slug": "hongloumeng",
+      "title": "红楼梦",
+      "author": "曹雪芹 高鹗",
+      "edition": null,
+      "cover": null,
+      "capabilities": [
+        "cast",
+        "groups",
+        "themes"
+      ],
+      "group_type": "clan",
+      "schema_version": 7,
+      "counts": {
+        "audit_log": 3233,
+        "chapter_texts": 120,
+        "citations": 733,
+        "conflicts": 383,
+        "deed_importance": 1037,
+        "entity_citations": 8262,
+        "event_participants": 1041,
+        "event_places": 215,
+        "event_relations": 45,
+        "events": 619,
+        "group_seats": 0,
+        "groups": 14,
+        "merge_candidates": 448,
+        "person_groups": 92,
+        "person_relations": 572,
+        "person_variants": 259,
+        "persons": 395,
+        "pipeline_runs": 120,
+        "places": 157,
+        "qa_samples": 0,
+        "rejected_merges": 0,
+        "theme_occurrences": 485,
+        "themes": 58
+      },
+      "version": "2026-06-hlm-full",
+      "language": "zh-CN",
+      "bundle": {
+        "path": "books/hlm/hlm-2026-06-hlm-full.sqlite",
+        "bytes": 10285056,
+        "sha256": "06ce687bd66934b1dc586691402b836a3d68e2479c404582cb2b3e338f950bf7"
       }
     }
   ]
